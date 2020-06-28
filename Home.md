@@ -70,9 +70,15 @@ https://www2.mouser.com/ProductDetail/Wurth-Elektronik/885012207072?qs=0KOYDY2FL
 
 Backplane Connector - 2.54 mm pitch right angle 64-pin connector
 
+https://www2.mouser.com/ProductDetail/3M-Electronic-Solutions-Division/N2564-5002RB?qs=dMyV3I0KP7POg7mvTboLEQ%3D%3D
 
+or
 
-BNCs - 75 Ohm right angle
+https://www.tme.eu/dk/en/details/t821-1-64-r1/idc-connectors/amphenol/t821164a1r100ceu/
+
+# Specific to the BKM-129X Simple Full-Size 
+
+**BNCs - 75 Ohm right angle
 
 https://www2.mouser.com/ProductDetail/TE-Connectivity/1-1478032-0?qs=sXy4Dx%2FMQpPRV5Vl6z5u9w%3D%3D
 
@@ -80,3 +86,10 @@ or
 
 https://www.tme.eu/dk/en/details/rf1-01a-d-00-75/bnc-connectors/adam-tech/rf1-01b-d-00-75/
 
+**SW1,SW2,SW3,SW4 - DPDT Slide switch SMT JS202011SCQN**
+
+https://www2.mouser.com/ProductDetail/CK/JS202011SCQN?qs=%2Fha2pyFadujEk0HYYCwwdLh%2F0KCjVAA5AmiqsqTkWPIp2UF%2FjxpGvQ%3D%3D
+
+or
+
+https://www.tme.eu/dk/en/details/mss-2235s/slide-switches/ninigi/
