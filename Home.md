@@ -86,7 +86,7 @@ or
 
 https://www.tme.eu/dk/en/details/rf1-01a-d-00-75/bnc-connectors/adam-tech/rf1-01b-d-00-75/
 
-SW1,SW2,SW3,SW4 - DPDT Slide switch SMT JS202011SCQN**
+SW1,SW2,SW3,SW4 - DPDT Slide switch SMT JS202011SCQN
 
 https://www2.mouser.com/ProductDetail/CK/JS202011SCQN?qs=%2Fha2pyFadujEk0HYYCwwdLh%2F0KCjVAA5AmiqsqTkWPIp2UF%2FjxpGvQ%3D%3D
 
